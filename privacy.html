@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · TubeDrive</title>
+<meta name="description" content="How the TubeDrive Android app accesses, uses, stores and shares your data, including Google user data.">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="32" height="32">TubeDrive</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/privacy" aria-current="page">Privacy policy</a>
+      <a href="/terms">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <h1>Privacy policy</h1>
+  <p class="meta">Effective 2 December 2026</p>
+
+  <p>TubeDrive is an Android app, made by Kawsar Ahmed, that backs up the videos on your phone to your own YouTube channel. This policy explains what data TubeDrive accesses, how it uses, stores and shares that data, and how you can remove it.</p>
+  <p><strong>In short:</strong> TubeDrive has no servers. Your videos and your Google sign-in go only from your phone to Google. The developer never receives any of your data. TubeDrive has no ads, no analytics and no tracking.</p>
+
+  <h2>1. Data TubeDrive accesses</h2>
+  <h3>On your phone</h3>
+  <ul>
+    <li><strong>Videos</strong> in the folders you choose (with Android's video access permission), and their details: file name, size, recording date, length and folder name. TubeDrive reads these to find new videos and upload them.</li>
+    <li><strong>Videos you share to TubeDrive</strong> from another app. If the shared file can't be read directly, TubeDrive keeps a temporary copy in its private storage and deletes it after the upload.</li>
+    <li><strong>Your settings</strong>, such as chosen folders, Wi-Fi and charging rules, and the privacy setting for uploads.</li>
+  </ul>
+  <h3>Google user data</h3>
+  <p>When you sign in with Google, TubeDrive asks for these permissions (OAuth scopes):</p>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/youtube.upload</code>: to upload videos to your YouTube channel.</li>
+    <li><code>https://www.googleapis.com/auth/youtube.readonly</code>: to read your channel's name, and the list of videos on your channel that TubeDrive uploaded (their video IDs, upload dates and descriptions), so it can show where your videos go and avoid uploading the same video twice.</li>
+  </ul>
+  <p>Google gives TubeDrive an access token and a refresh token so it can upload in the background. If you connect TubeDrive to your own Google Cloud project, the app also stores that project's OAuth Client ID and Client secret.</p>
+
+  <h2>2. How TubeDrive uses this data</h2>
+  <ul>
+    <li>To upload the videos you chose to your own YouTube channel, with the privacy setting you picked (Private or Unlisted).</li>
+    <li>To fill in each uploaded video's details. The <strong>title</strong> is the recording date and file name. The <strong>description</strong> lists the original file name, recording time, file size, folder name, and your phone's manufacturer and model. The recording date is also set on the video. These details become part of the video on your channel, where only you (or, for Unlisted, people with the link) can see them.</li>
+    <li>To show your channel name in the app, and to recognise videos that are already on your channel so they aren't uploaded again.</li>
+    <li>To show upload progress, notifications and the upload history inside the app.</li>
+  </ul>
+  <p>TubeDrive doesn't use your data for advertising, profiling, or training of any kind, and no person reads your data. TubeDrive does not use Google user data for any purpose other than providing and improving the backup feature you see in the app.</p>
+
+  <h2>3. Limited Use disclosure</h2>
+  <p>TubeDrive's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>4. How data is stored and protected</h2>
+  <ul>
+    <li>All data stays <strong>on your phone</strong>, in TubeDrive's private app storage. Nothing is stored on any server run by TubeDrive or its developer, because there is none.</li>
+    <li>Your Google tokens and OAuth Client secret are <strong>encrypted</strong> with a key held in the Android Keystore.</li>
+    <li>Android app backup and device-to-device transfer are turned off for TubeDrive, so this data isn't copied to other devices or to cloud backups.</li>
+    <li>All communication with Google uses HTTPS.</li>
+  </ul>
+
+  <h2>5. How data is shared</h2>
+  <p>TubeDrive sends data <strong>only to Google</strong>: your sign-in goes to Google's sign-in service, and your videos and their details go to YouTube through the YouTube Data API. TubeDrive does not sell, rent, share or transfer your data to any other person or company, and it contains no third-party analytics, advertising or crash-reporting code.</p>
+  <p>TubeDrive uses YouTube API Services. Data you upload to YouTube is handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+  <h2>6. Keeping and deleting your data</h2>
+  <ul>
+    <li><strong>Sign out</strong> in TubeDrive's settings to delete your Google tokens and OAuth client details from the phone and revoke TubeDrive's access with Google.</li>
+    <li><strong>Uninstall</strong> TubeDrive to delete everything it stored on your phone.</li>
+    <li><strong>Revoke access</strong> at any time from Google's security settings: <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>.</li>
+    <li>Videos already uploaded stay on your YouTube channel under your control. TubeDrive can't delete them; you can delete them in <a href="https://studio.youtube.com/">YouTube Studio</a>.</li>
+  </ul>
+  <p>Since the developer holds no data about you, there is nothing to request or delete from the developer's side.</p>
+
+  <h2>7. Children</h2>
+  <p>TubeDrive is not directed at children under 13 and doesn't knowingly collect data from them. Uploading to YouTube requires a Google account that meets Google's age requirements.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date. If TubeDrive ever starts using your data in a new way, it will ask for your consent first.</p>
+
+  <h2>9. Contact</h2>
+  <p>Questions about this policy or your data: <a href="https://github.com/prokawsar/tubedrive/issues">open an issue on GitHub</a>.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Kawsar Ahmed</span>
+    <nav aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/terms">Terms of service</a>
+      <a href="https://github.com/prokawsar/tubedrive">GitHub</a>
+    </nav>
+    <p>TubeDrive is not affiliated with, endorsed by or sponsored by Google or YouTube. YouTube is a trademark of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>
